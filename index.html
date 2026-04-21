@@ -1,0 +1,1269 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مكتب النخب والكفاءات النسوية</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Tajawal', sans-serif; }
+    
+    .gradient-bg {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    }
+    
+    .gold-gradient {
+      background: linear-gradient(135deg, #d4af37 0%, #f4e4bc 50%, #d4af37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .card-glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    
+    .floating {
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    
+    .pulse-gold {
+      animation: pulseGold 2s ease-in-out infinite;
+    }
+    
+    @keyframes pulseGold {
+      0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+      50% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.6); }
+    }
+
+    .nav-link {
+      scroll-behavior: smooth;
+    }
+
+    .nav-link:hover {
+      color: #fbbf24;
+    }
+
+    .header-slide-up {
+      animation: slideUpIn 0.8s ease-out forwards;
+    }
+
+    @keyframes slideUpIn {
+      from {
+        opacity: 0;
+        transform: translateY(100px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    header {
+      position: relative !important;
+      z-index: 40;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <style>body { box-sizing: border-box; }</style>
+ </head>
+ <body class="h-full gradient-bg text-white overflow-auto">
+  <div class="w-full h-full flex flex-col"><!-- Language Switcher -->
+   <div class="fixed top-0 left-0 right-0 z-50 bg-gradient-to-b from-slate-900 via-slate-900 to-transparent pt-4 pb-4 flex justify-start md:justify-center px-4 pointer-events-none">
+    <div class="flex gap-2 pointer-events-auto">
+     <button onclick="setLanguage('ar')" class="bg-amber-500/20 hover:bg-amber-500/40 border border-amber-400/50 hover:border-amber-400 rounded-lg px-3 py-2 text-sm font-semibold transition text-amber-300 hover:shadow-lg hover:shadow-amber-500/50" id="lang-ar">العربية</button> <button onclick="setLanguage('en')" class="bg-white/10 hover:bg-white/20 border border-white/20 hover:border-white/40 rounded-lg px-3 py-2 text-sm font-semibold transition text-gray-300 hover:shadow-lg hover:shadow-white/20" id="lang-en">English</button> <button onclick="setLanguage('ku')" class="bg-white/10 hover:bg-white/20 border border-white/20 hover:border-white/40 rounded-lg px-3 py-2 text-sm font-semibold transition text-gray-300 hover:shadow-lg hover:shadow-white/20" id="lang-ku">کوردی</button>
+    </div>
+   </div>
+   <div class="fixed top-20 right-10 w-32 h-32 rounded-full bg-gradient-to-br from-amber-500/10 to-transparent floating" style="animation-delay: 0s;"></div>
+   <div class="fixed bottom-40 left-10 w-24 h-24 rounded-full bg-gradient-to-br from-amber-500/10 to-transparent floating" style="animation-delay: 2s;"></div>
+   <div class="fixed top-1/2 right-1/4 w-16 h-16 rounded-full bg-gradient-to-br from-amber-500/5 to-transparent floating" style="animation-delay: 4s;"></div><!-- Navigation Header -->
+   <header class="sticky top-20 z-40 bg-gradient-to-b from-slate-900 via-slate-900 to-transparent border-b border-amber-400/20 backdrop-blur-sm header-slide-up">
+    <div class="max-w-7xl mx-auto px-4 py-4">
+     <div class="text-center mb-10">
+      <h1 id="site-title" class="text-3xl md:text-4xl font-bold gold-gradient mb-2 header-slide-up" style="animation-delay: 0.1s;">مكتب النخب والكفاءات</h1>
+      <p id="site-subtitle" class="text-sm md:text-lg text-amber-200/80 font-medium header-slide-up" style="animation-delay: 0.2s;">نحو تمكين المرأة وبناء المستقبل</p>
+     </div>
+     <nav class="flex flex-wrap justify-center gap-1 md:gap-2"><a href="#about" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-about-link" style="animation-delay: 0.3s;">من نحن</a> <a href="#elite" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-elite-link" style="animation-delay: 0.35s;">النخب المستهدفات</a> <a href="#methodology" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-methodology-link" style="animation-delay: 0.4s;">منهجية</a> <a href="#programs" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-programs-link" style="animation-delay: 0.45s;">البرامج</a> <a href="#benefits" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-benefits-link" style="animation-delay: 0.5s;">الفوائد</a> <a href="#services" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-services-link" style="animation-delay: 0.55s;">الخدمات</a> <a href="#articles" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-articles-link" style="animation-delay: 0.6s;">المقالات</a> <a href="#contact" class="text-xs md:text-sm px-3 py-2 rounded-lg hover:bg-amber-500/20 hover:border-amber-400 border border-transparent transition text-amber-100 header-slide-up" id="nav-contact-link" style="animation-delay: 0.65s;">التواصل</a>
+     </nav>
+    </div>
+   </header>
+   <main class="flex-1 px-4 py-8">
+    <div class="max-w-4xl mx-auto space-y-10"><!-- About Section -->
+     <section id="about" class="card-glass rounded-3xl p-8 mt-8">
+      <h2 id="about-title" class="text-2xl font-bold text-amber-400 mb-8 text-center">من نحن و أهدافنا و رؤيتنا و فلسفة المكتب</h2>
+      <div class="space-y-6 mt-6">
+       <div class="border-r-4 border-amber-400 pr-4">
+        <h3 id="foundation-title" class="text-amber-300 font-bold mb-3 text-lg">فكرة التأسيس</h3>
+        <p id="foundation-p1" class="text-gray-300 leading-relaxed mb-3">يضم مجتمعنا عدد كبير من النخب والكفاءات النسوية المتميزة في مختلف المجالات والتخصصات، سواء في المجال الأكاديمي أو الإداري أو الاستشاري أو المهني والفنون، وقد أثبتت المرأة العراقية قدرتها على تحقيق حضور مهني ومعرفي لافت في مختلف الميادين.</p>
+        <p id="foundation-p2" class="text-gray-300 leading-relaxed mb-3">إلا أن هذه الطاقات غالباً ما تعمل بصورة فردية ومتفرقة، رغم ما تمتلكه من خبرة وتأثير وإمكانية حقيقية للإسهام في تطوير المجتمع. ومن هذا المنطلق جاء تأسيس مكتب النخب والكفاءات النسوية ليكون مساحة جامعة لهذه الطاقات، ومنصة تفاعلية تجمع السيدات المتميزات من مختلف التخصصات ضمن إطار منظم يتيح التعاون وتبادل الخبرات والعمل المشترك.</p>
+        <p id="foundation-p3" class="text-gray-300 leading-relaxed mb-3">إن الهدف من هذا المكتب ليس مجرد إنشاء تجمع للنخب، بل بناء شبكة نسوية نوعية قادرة على إنتاج مبادرات وأفكار ومشاريع ذات أثر إيجابي في المجتمع.</p>
+       </div>
+       <div class="border-r-4 border-amber-400 pr-4">
+        <h3 id="vision-title" class="text-amber-300 font-bold mb-3 text-lg">الرؤية</h3>
+        <p id="vision-text" class="text-gray-300 leading-relaxed">بناء شبكة نسوية رائدة تضم نخبة من الكفاءات والخبرات النسوية المتميزة من مختلف التخصصات، تعمل ضمن إطار مؤسسي يعزز دور المرأة المتخصصة في المجتمع ويسهم في دعم المبادرات ذات الأثر الإيجابي.</p>
+       </div>
+       <div class="border-r-4 border-amber-400 pr-4">
+        <h3 id="mission-title" class="text-amber-300 font-bold mb-3 text-lg">الرسالة</h3>
+        <p id="mission-text" class="text-gray-300 leading-relaxed">استقطاب وتنظيم وتمكين الكفاءات النسوية من مختلف المجالات، وتوفير بيئة تفاعلية تعزز التعاون وتبادل الخبرات، وتحويل الخبرات الفردية إلى طاقات جماعية قادرة على المبادرة والتأثير.</p>
+       </div>
+       <div class="border-r-4 border-amber-400 pr-4">
+        <h3 id="philosophy-title" class="text-amber-300 font-bold mb-3 text-lg">فلسفة المكتب</h3>
+        <p id="philosophy-intro" class="text-gray-300 leading-relaxed mb-3">يقوم مكتب النخب والكفاءات النسوية على فكرة أساسية مفادها أن القيمة الحقيقية لأي شبكة مهنية تكمن في نوعية أعضائها وليس في حجمها العددي.</p>
+        <p id="philosophy-main" class="text-gray-300 leading-relaxed">ولهذا السبب يركز المكتب على اختيار النخب والكفاءات بعناية وفق معايير نوعية تعكس الخبرة المهنية والحضور المجتمعي والقدرة على الإسهام الفاعل في العمل المشترك. إن الهدف ليس جمع أكبر عدد ممكن من المشاركات، بل بناء شبكة متماسكة من السيدات المتميزات القادرات على إحداث أثر حقيقي.</p>
+        <div class="bg-white/5 rounded-lg p-4 mt-4">
+         <h4 id="criteria-heading" class="text-amber-300 font-bold mb-3">معايير الانضمام:</h4>
+         <ul class="space-y-2 text-gray-300 text-sm">
+          <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="criterion-1">التميز المهني أو العلمي</span></li>
+          <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="criterion-2">الخبرة العملية في المجال التخصصي</span></li>
+          <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="criterion-3">الحضور أو التأثير في الوسط المهني أو المجتمعي</span></li>
+          <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="criterion-4">الرغبة في المشاركة بالمبادرات والأنشطة النوعية</span></li>
+         </ul>
+        </div>
+       </div>
+      </div>
+     </section><!-- Target Groups Section -->
+     <section id="elite" class="card-glass rounded-3xl p-8">
+      <h2 id="target-title" class="text-2xl font-bold text-amber-400 mb-6 text-center">من هن النخب المستهدفات؟</h2>
+      <div class="space-y-6">
+       <p id="target-intro" class="text-gray-300 leading-relaxed">يستهدف المكتب السيدات المتميزات في مجالات متعددة:</p>
+       <div class="grid md:grid-cols-2 gap-3">
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-1" class="text-gray-300">الأكاديميات والباحثات</span>
+        </div>
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-2" class="text-gray-300">الطبيبات والمهندسات</span>
+        </div>
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-3" class="text-gray-300">القانونيات والمتخصصات في الشأن العام</span>
+        </div>
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-4" class="text-gray-300">سيدات الأعمال</span>
+        </div>
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-5" class="text-gray-300">الإعلاميات والكاتبات والمثقفات</span>
+        </div>
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-6" class="text-gray-300">الرياضيات والفنانات</span>
+        </div>
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-7" class="text-gray-300">المختصات في الابتكار والتكنولوجيا</span>
+        </div>
+        <div class="bg-white/5 rounded-lg p-3">
+         <span class="text-amber-300 font-bold">• </span><span id="target-8" class="text-gray-300">صاحبات المهن والاستشارات المهنية</span>
+        </div>
+       </div>
+       <p id="target-end" class="text-gray-300 leading-relaxed text-sm">يقوم المكتب على مبدأ تنوع التخصصات باعتباره مصدر قوة، حيث يخلق تنوع الخبرات مجالاً غنياً بالمعرفة والرؤى المختلفة.</p>
+      </div>
+     </section><!-- Work Methodology Section -->
+     <section id="methodology" class="card-glass rounded-3xl p-8">
+      <h2 id="method-title" class="text-2xl font-bold text-amber-400 mb-6 text-center">منهجية العمل</h2>
+      <div class="space-y-6">
+       <p id="method-intro" class="text-gray-300 leading-relaxed">يعتمد المكتب في عمله على منهجية تقوم على التكامل بين التخصصات والتعاون بين الخبرات، من خلال مسارين رئيسيين:</p>
+       <div class="border-r-4 border-amber-400 pr-4">
+        <h3 id="specialized-title" class="text-amber-300 font-bold mb-3 text-lg">أولاً: لقاءات النخب المتخصصة</h3>
+        <p id="specialized-intro" class="text-gray-300 leading-relaxed mb-3">بهدف تنظيم لقاءات تجمع السيدات من التخصص الواحد:</p>
+        <ul class="space-y-2 text-gray-300 text-sm">
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="specialized-1">التعارف المهني بين المختصات</span></li>
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="specialized-2">تبادل الخبرات المهنية</span></li>
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="specialized-3">مناقشة التحديات المشتركة في المجال التخصصي</span></li>
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="specialized-4">بناء علاقات وشراكات مهنية بين المشاركات</span></li>
+        </ul>
+       </div>
+       <div class="border-r-4 border-amber-400 pr-4">
+        <h3 id="cross-title" class="text-amber-300 font-bold mb-3 text-lg">ثانياً: جلسات الحوار بين التخصصات المختلفة</h3>
+        <p id="cross-intro" class="text-gray-300 leading-relaxed mb-3">إلى جانب اللقاءات التخصصية، ينظم المكتب جلسات حوارية تجمع نخبة من تخصصات متعددة لمناقشة القضايا المجتمعية والمهنية العامة:</p>
+        <ul class="space-y-2 text-gray-300 text-sm">
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="cross-1">تبادل الرؤى بين التخصصات المختلفة</span></li>
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="cross-2">طرح الأفكار والمبادرات</span></li>
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="cross-3">مناقشة التحديات المجتمعية</span></li>
+         <li class="flex items-start gap-3"><span class="text-amber-400 mt-1">•</span> <span id="cross-4">المساهمة في صياغة حلول واقعية لها</span></li>
+        </ul>
+       </div>
+      </div>
+     </section><!-- Programs Section -->
+     <section id="programs" class="card-glass rounded-3xl p-8">
+      <h2 id="programs-title" class="text-2xl font-bold text-amber-400 mb-6 text-center">برامج وأنشطة المكتب</h2>
+      <div class="space-y-6">
+       <p id="programs-intro" class="text-gray-300 leading-relaxed">يسعى المكتب إلى إطلاق مجموعة من البرامج والأنشطة التي تعزز دور النخب النسوية في المجتمع:</p>
+       <div class="space-y-4">
+        <div class="bg-white/5 rounded-lg p-4 border-l-4 border-amber-400">
+         <h4 id="program-1-title" class="text-amber-300 font-bold mb-2">استضافة الشخصيات المؤثرة</h4>
+         <p id="program-1-intro" class="text-gray-300 text-sm mb-3">تنظيم لقاءات حوارية مع شخصيات مؤثرة في مجالات مختلفة:</p>
+         <ul class="space-y-1 text-gray-300 text-sm">
+          <li id="program-1-item-1">• الشخصيات السياسية</li>
+          <li id="program-1-item-2">• الشخصيات الأكاديمية</li>
+          <li id="program-1-item-3">• الشخصيات الرياضية</li>
+          <li id="program-1-item-4">• الشخصيات الثقافية والفنية</li>
+          <li id="program-1-item-5">• الشخصيات النسوية المؤثرة</li>
+         </ul>
+        </div>
+        <div class="bg-white/5 rounded-lg p-4 border-l-4 border-amber-400">
+         <h4 id="program-2-title" class="text-amber-300 font-bold mb-2">اللقاءات التخصصية</h4>
+         <p id="program-2-text" class="text-gray-300 text-sm mb-3">تنظيم لقاءات تجمع النخب من التخصص الواحد بهدف بناء شبكة علاقات مهنية وتبادل الخبرات والتعاون بين المختصات.</p>
+        </div>
+        <div class="bg-white/5 rounded-lg p-4 border-l-4 border-amber-400">
+         <h4 id="program-3-title" class="text-amber-300 font-bold mb-2">اللقاءات الحوارية للنخب</h4>
+         <p id="program-3-text" class="text-gray-300 text-sm mb-3">جلسات حوارية دورية تجمع الكفاءات النسوية من تخصصات مختلفة لمناقشة القضايا المجتمعية والمهنية وطرح الأفكار والحلول.</p>
+        </div>
+        <div class="bg-white/5 rounded-lg p-4 border-l-4 border-amber-400">
+         <h4 id="program-4-title" class="text-amber-300 font-bold mb-2">الورش التدريبية والتثقيفية</h4>
+         <p id="program-4-intro" class="text-gray-300 text-sm mb-3">تنظيم ورش عمل متخصصة تسهم في:</p>
+         <ul class="space-y-1 text-gray-300 text-sm">
+          <li id="program-4-item-1">• تطوير القدرات المهنية</li>
+          <li id="program-4-item-2">• تعزيز المهارات القيادية</li>
+          <li id="program-4-item-3">• تبادل الخبرات العملية</li>
+          <li id="program-4-item-4">• دعم المسار المهني للنخب المشاركة</li>
+         </ul>
+        </div>
+        <div class="bg-white/5 rounded-lg p-4 border-l-4 border-amber-400">
+         <h4 id="program-5-title" class="text-amber-300 font-bold mb-2">الندوات والحوارات العامة</h4>
+         <p id="program-5-text" class="text-gray-300 text-sm">تنظيم والمشاركة في ندوات عامة وخاصة تناقش قضايا اجتماعية وثقافية واقتصادية ذات اهتمام عام.</p>
+        </div>
+        <div class="bg-white/5 rounded-lg p-4 border-l-4 border-amber-400">
+         <h4 id="program-6-title" class="text-amber-300 font-bold mb-2">المبادرات المجتمعية</h4>
+         <p id="program-6-text" class="text-gray-300 text-sm">تبني وتنفيذ مبادرات ونشاطات مجتمعية تهدف إلى خدمة المجتمع وتعزيز دور المرأة المتخصصة في العمل العام.</p>
+        </div>
+        <div class="bg-white/5 rounded-lg p-4 border-l-4 border-amber-400">
+         <h4 id="program-7-title" class="text-amber-300 font-bold mb-2">دعم الأفكار والمبادرات النوعية</h4>
+         <p id="program-7-text" class="text-gray-300 text-sm">يتيح المكتب للمشاركات طرح أفكار ومبادرات جديدة، والعمل على دعم المبادرات القابلة للتطبيق والتي تحمل قيمة مضافة للمجتمع.</p>
+        </div>
+       </div>
+      </div>
+     </section><!-- Benefits Section -->
+     <section id="benefits" class="card-glass rounded-3xl p-8">
+      <h2 id="benefits-title" class="text-2xl font-bold text-amber-400 mb-6 text-center">فوائد الانضمام إلى شبكة النخب</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+       <div class="bg-white/5 rounded-lg p-4">
+        <span class="text-amber-400 font-bold">✓</span> <span id="benefit-1" class="text-gray-300">التعارف والتواصل مع نخبة من السيدات المتميزات</span>
+       </div>
+       <div class="bg-white/5 rounded-lg p-4">
+        <span class="text-amber-400 font-bold">✓</span> <span id="benefit-2" class="text-gray-300">بناء علاقات وشراكات مهنية جديدة</span>
+       </div>
+       <div class="bg-white/5 rounded-lg p-4">
+        <span class="text-amber-400 font-bold">✓</span> <span id="benefit-3" class="text-gray-300">المشاركة في اللقاءات الحوارية والندوات والفعاليات النوعية</span>
+       </div>
+       <div class="bg-white/5 rounded-lg p-4">
+        <span class="text-amber-400 font-bold">✓</span> <span id="benefit-4" class="text-gray-300">تبادل الخبرات المهنية والمعرفية</span>
+       </div>
+       <div class="bg-white/5 rounded-lg p-4">
+        <span class="text-amber-400 font-bold">✓</span> <span id="benefit-5" class="text-gray-300">المساهمة في المبادرات المجتمعية</span>
+       </div>
+       <div class="bg-white/5 rounded-lg p-4">
+        <span class="text-amber-400 font-bold">✓</span> <span id="benefit-6" class="text-gray-300">المشاركة في مشاريع وأنشطة ذات أثر مجتمعي</span>
+       </div>
+      </div>
+     </section><!-- Services Section -->
+     <section id="services" class="card-glass rounded-3xl p-8">
+      <h2 id="services-title" class="text-2xl font-bold text-amber-400 mb-6 text-center">خدماتنا</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+       <div class="bg-white/5 rounded-2xl p-6 hover:bg-white/10 transition">
+        <h3 id="service-1-title" class="text-amber-300 font-bold mb-3">الاستشارات المهنية</h3>
+        <p id="service-1-text" class="text-gray-300 text-sm">تقديم استشارات متخصصة في مختلف المجالات من قبل كفاءات متميزة.</p>
+       </div>
+       <div class="bg-white/5 rounded-2xl p-6 hover:bg-white/10 transition">
+        <h3 id="service-2-title" class="text-amber-300 font-bold mb-3">برامج التطوير</h3>
+        <p id="service-2-text" class="text-gray-300 text-sm">تنظيم ورش عمل وبرامج تدريبية لتطوير المهارات والقدرات.</p>
+       </div>
+       <div class="bg-white/5 rounded-2xl p-6 hover:bg-white/10 transition">
+        <h3 id="service-3-title" class="text-amber-300 font-bold mb-3">الشراكات والتعاون</h3>
+        <p id="service-3-text" class="text-gray-300 text-sm">بناء شراكات استراتيجية مع المؤسسات والجهات الحكومية وغير الحكومية.</p>
+       </div>
+       <div class="bg-white/5 rounded-2xl p-6 hover:bg-white/10 transition">
+        <h3 id="service-4-title" class="text-amber-300 font-bold mb-3">شبكة التواصل</h3>
+        <p id="service-4-text" class="text-gray-300 text-sm">إنشاء منصة للتواصل والتفاعل بين النخب والكفاءات النسوية.</p>
+       </div>
+      </div>
+     </section><!-- Articles Section -->
+     <section id="articles" class="card-glass rounded-3xl p-8">
+      <h2 id="articles-title" class="text-2xl font-bold text-amber-400 mb-8 text-center">مقالات النخب</h2>
+      <div class="space-y-6 mb-12 pb-8 border-b border-amber-400/20" id="articles-container">
+       <div id="no-articles" class="text-center py-12">
+        <div class="w-16 h-16 bg-gradient-to-br from-amber-500/20 to-transparent rounded-full flex items-center justify-center mx-auto mb-4">
+         <i data-lucide="book-open" style="width: 32px; height: 32px;" class="text-amber-300/50"></i>
+        </div>
+        <p id="no-articles-text" class="text-gray-400 text-lg">لا توجد مقالات حتى الآن</p>
+        <p class="text-gray-500 text-sm mt-2">تابعينا قريباً لمقالات جديدة من نخب المكتب</p>
+       </div>
+      </div>
+     </section><!-- Contact Section -->
+     <section id="contact" class="card-glass rounded-3xl p-8">
+      <h2 id="contact-us-title" class="text-2xl font-bold text-amber-400 mb-8 text-center">تواصلي معنا</h2>
+      <div class="grid md:grid-cols-2 gap-6 mb-12 pb-8 border-b border-amber-400/20">
+       <a href="mailto:elitecompetencies@gmail.com" class="text-center hover:opacity-80 transition">
+        <div class="w-14 h-14 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mx-auto mb-4 pulse-gold">
+         <i data-lucide="mail" class="text-white" style="width: 28px; height: 28px;"></i>
+        </div><h3 id="email-label" class="text-amber-300 font-bold mb-2">البريد الإلكتروني</h3><p class="text-gray-300 text-sm">elitecompetencies@gmail.com</p></a>
+       <div class="text-center">
+        <div class="w-14 h-14 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mx-auto mb-4 pulse-gold">
+         <i data-lucide="map-pin" class="text-white" style="width: 28px; height: 28px;"></i>
+        </div>
+        <h3 id="location-label" class="text-amber-300 font-bold mb-2">الموقع</h3>
+        <p id="location-text" class="text-gray-300 text-sm">بغداد - العراق</p>
+       </div>
+      </div>
+      <div class="mb-12 pb-8 border-b border-amber-400/20">
+       <p id="click-to-open" class="text-center text-gray-400 text-sm mb-6">اضغطي على الأيقونات أدناه لفتح التطبيقات والتواصل معنا مباشرة</p>
+       <div class="flex gap-4 justify-center max-w-md mx-auto">
+        <a href="https://wa.me/9647759392919?text=السلام عليكم، أود التواصل مع مكتب النخب والكفاءات النسوية" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-green-500/20 to-green-600/20 hover:from-green-500/30 hover:to-green-600/30 rounded-xl p-4 flex flex-col items-center gap-2 transition group border border-green-500/40 hover:border-green-400/70 flex-1">
+         <div class="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center flex-shrink-0 group-hover:shadow-lg group-hover:shadow-green-500/60">
+          <svg style="width: 24px; height: 24px;" class="text-white" viewbox="0 0 24 24" fill="currentColor">
+           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378c-3.055 2.346-3.797 6.511-1.644 9.857 1.676 2.543 4.664 3.975 7.774 3.627 3.110-.348 5.592-2.956 6.031-6.157.438-3.201-1.48-6.144-4.576-7.066zm0-2.034c4.302 0 7.794 3.492 7.794 7.794s-3.492 7.794-7.794 7.794S4.412 20.87 4.412 16.57s3.492-7.794 7.794-7.794z" />
+          </svg>
+         </div><p id="whatsapp-label" class="text-green-200 font-bold text-sm">واتس آب</p></a> <a href="tel:+9647759392919" class="bg-gradient-to-r from-blue-500/20 to-blue-600/20 hover:from-blue-500/30 hover:to-blue-600/30 rounded-xl p-4 flex flex-col items-center gap-2 transition group border border-blue-500/40 hover:border-blue-400/70 flex-1">
+         <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center flex-shrink-0 group-hover:shadow-lg group-hover:shadow-blue-500/60">
+          <i data-lucide="phone" class="text-white" style="width: 24px; height: 24px;"></i>
+         </div><p id="call-label" class="text-blue-200 font-bold text-sm">اتصل مباشرة</p></a>
+       </div>
+      </div>
+      <div>
+       <h3 id="follow-title" class="text-amber-300 font-bold mb-6 text-center text-lg">تابعينا على وسائل التواصل</h3>
+       <p id="follow-intro" class="text-center text-gray-400 text-sm mb-8">اضغطي على أي أيقونة أدناه لمتابعتنا والبقاء على تواصل معنا</p>
+       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        <a href="https://www.facebook.com/share/187jUUCJBY/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-white/10 rounded-xl p-4 text-center transition transform hover:scale-105 group">
+         <div class="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-full flex items-center justify-center mx-auto mb-2 group-hover:shadow-lg group-hover:shadow-blue-500/50">
+          <i data-lucide="facebook" class="text-white" style="width: 20px; height: 20px;"></i>
+         </div><p id="fb-label" class="text-gray-300 text-xs font-medium">فيسبوك</p></a> <a href="https://www.instagram.com/women.elite.competencies?igsh=MWUxZDBpOGltcXcyag==" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-white/10 rounded-xl p-4 text-center transition transform hover:scale-105 group">
+         <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-2 group-hover:shadow-lg group-hover:shadow-pink-500/50">
+          <i data-lucide="instagram" class="text-white" style="width: 20px; height: 20px;"></i>
+         </div><p id="ig-label" class="text-gray-300 text-xs font-medium">انستغرام</p></a> <a href="https://x.com/womeneliteiq?s=11" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-white/10 rounded-xl p-4 text-center transition transform hover:scale-105 group">
+         <div class="w-12 h-12 bg-gradient-to-br from-red-600 to-red-700 rounded-full flex items-center justify-center mx-auto mb-2 group-hover:shadow-lg group-hover:shadow-red-500/50">
+          <svg style="width: 20px; height: 20px;" class="text-white" viewbox="0 0 24 24" fill="currentColor">
+           <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7z" />
+          </svg>
+         </div><p id="tw-label" class="text-gray-300 text-xs font-medium">إكس</p></a> <a href="https://www.linkedin.com/in/elite-competencies-1042423b6?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-white/10 rounded-xl p-4 text-center transition transform hover:scale-105 group">
+         <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-2 group-hover:shadow-lg group-hover:shadow-blue-500/50">
+          <i data-lucide="linkedin" class="text-white" style="width: 20px; height: 20px;"></i>
+         </div><p id="li-label" class="text-gray-300 text-xs font-medium">لينكد إن</p></a> <a href="https://t.me/womeniqelitee" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-white/10 rounded-xl p-4 text-center transition transform hover:scale-105 group">
+         <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-2 group-hover:shadow-lg group-hover:shadow-cyan-500/50">
+          <svg style="width: 20px; height: 20px;" class="text-white" viewbox="0 0 24 24" fill="currentColor">
+           <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.07.02-.32-.12-.46-.13-.13-.32-.08-.46-.05-.19.05-3.47 2.48-4.76 3.48-.45.33-.86.49-1.22.48-.4-.01-1.17-.23-1.75-.42-.7-.23-1.25-.35-1.2-.74.03-.39.49-.77 1.34-1.06 5.29-1.7 8.84-2.53 10.67-2.66 1.25-.08 2.41.27 2.65 1.31z" />
+          </svg>
+         </div><p id="tg-label" class="text-gray-300 text-xs font-medium">تلغرام</p></a> <a href="https://youtube.com/@elitecompetencies?si=Zutf-Xq3CwVuUBqm" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-white/10 rounded-xl p-4 text-center transition transform hover:scale-105 group">
+         <div class="w-12 h-12 bg-gradient-to-br from-red-600 to-red-800 rounded-full flex items-center justify-center mx-auto mb-2 group-hover:shadow-lg group-hover:shadow-red-500/50">
+          <i data-lucide="youtube" class="text-white" style="width: 20px; height: 20px;"></i>
+         </div><p id="yt-label" class="text-gray-300 text-xs font-medium">يوتيوب</p></a> <a href="https://www.tiktok.com/@competencies9?_r=1&amp;_t=ZS-94i1VWlgq1J" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-white/10 rounded-xl p-4 text-center transition transform hover:scale-105 group">
+         <div class="w-12 h-12 bg-gradient-to-br from-black to-gray-900 rounded-full flex items-center justify-center mx-auto mb-2 group-hover:shadow-lg group-hover:shadow-gray-500/50">
+          <svg style="width: 20px; height: 20px;" class="text-white" viewbox="0 0 24 24" fill="currentColor">
+           <path d="M19.27 5.33C17.94 4.71 16.23 4.26 14.23 4c-.15 0-.3.09-.35.24-.04.13-.08.27-.12.4 1.9.57 2.8 1.38 3.73 2.69-.76-.38-1.53-.64-2.38-.88-.63-.24-1.313-.42-2.043-.53-.034-.006-.066.003-.088.024l-.022.027c-.025.04-.02.09.013.126.036.045.08.084.128.117 1.27.95 2.04 1.75 2.56 3.22.52 1.45.852 4.228.852 7.284 0 .14-.014.287-.042.43-.028.15-.1.257-.19.257-.09 0-.16-.107-.188-.257-.028-.143-.042-.29-.042-.43V7.02c0-1.77-.37-3.29-1.1-4.39-.73-1.1-1.82-1.88-3.14-2.16-.74-.16-1.56-.24-2.4-.24s-1.66.08-2.4.24c-1.32.28-2.41 1.06-3.14 2.16C4.37 3.73 4 5.25 4 7.02c0 3.056.332 5.834.852 7.284.52 1.47 1.29 2.27 2.56 3.22.048.033.092.072.128.117.033.036.038.086.013.126l-.022.027c-.022.021-.054.03-.088.024-.73-.11-1.413-.29-2.043-.53-.85-.24-1.62-.5-2.38-.88C4.56 15.62 3.35 14.64 2.73 13.27c-.62-1.37-.93-3.21-.93-5.27 0-2.06.31-3.9.93-5.27C3.35 1.4 4.56.42 6.27-.15c1.71-.57 3.84-.85 6.27-.85s4.56.28 6.27.85c1.71.57 2.92 1.55 3.54 2.92.62 1.37.93 3.21.93 5.27 0 2.06-.31 3.9-.93 5.27z" />
+          </svg>
+         </div><p id="tt-label" class="text-gray-300 text-xs font-medium">تيك توك</p></a>
+       </div>
+      </div>
+     </section>
+    </div>
+   </main>
+   <footer class="mt-16 border-t border-amber-400/20 py-8 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+     <p id="copyright" class="text-gray-400 text-sm">© 2026 مكتب النخب والكفاءات النسوية. جميع الحقوق محفوظة.</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+   lucide.createIcons();
+
+   let articles = [];
+   let articlesLoaded = false;
+
+   const translations = {
+     ar: {
+       title: "مكتب النخب والكفاءات النسوية",
+       subtitle: "نحو تمكين المرأة وبناء المستقبل",
+       navAbout: "من نحن",
+       navElite: "النخب المستهدفات",
+       navMethodology: "منهجية",
+       navPrograms: "البرامج",
+       navBenefits: "الفوائد",
+       navServices: "الخدمات",
+       navArticles: "المقالات",
+       navContact: "التواصل",
+       about: "من نحن",
+       foundationTitle: "فكرة التأسيس",
+       foundationP1: "يضم مجتمعنا عدد كبير من النخب والكفاءات النسوية المتميزة في مختلف المجالات والتخصصات، سواء في المجال الأكاديمي أو الإداري أو الاستشاري أو المهني والفنون، وقد أثبتت المرأة العراقية قدرتها على تحقيق حضور مهني ومعرفي لافت في مختلف الميادين.",
+       foundationP2: "إلا أن هذه الطاقات غالباً ما تعمل بصورة فردية ومتفرقة، رغم ما تمتلكه من خبرة وتأثير وإمكانية حقيقية للإسهام في تطوير المجتمع. ومن هذا المنطلق جاء تأسيس مكتب النخب والكفاءات النسوية ليكون مساحة جامعة لهذه الطاقات، ومنصة تفاعلية تجمع السيدات المتميزات من مختلف التخصصات ضمن إطار منظم يتيح التعاون وتبادل الخبرات والعمل المشترك.",
+       foundationP3: "إن الهدف من هذا المكتب ليس مجرد إنشاء تجمع للنخب، بل بناء شبكة نسوية نوعية قادرة على إنتاج مبادرات وأفكار ومشاريع ذات أثر إيجابي في المجتمع.",
+       articleTitlePlaceholder: "مثال: المرأة والتطور المهني",
+       authorPlaceholder: "مثال: د. فاطمة أحمد",
+       passwordPlaceholder: "أدخلي كلمة المرور",
+       visionTitle: "الرؤية",
+       visionText: "بناء شبكة نسوية رائدة تضم نخبة من الكفاءات والخبرات النسوية المتميزة من مختلف التخصصات، تعمل ضمن إطار مؤسسي يعزز دور المرأة المتخصصة في المجتمع ويسهم في دعم المبادرات ذات الأثر الإيجابي.",
+       missionTitle: "الرسالة",
+       missionText: "استقطاب وتنظيم وتمكين الكفاءات النسوية من مختلف المجالات، وتوفير بيئة تفاعلية تعزز التعاون وتبادل الخبرات، وتحويل الخبرات الفردية إلى طاقات جماعية قادرة على المبادرة والتأثير.",
+       philosophyTitle: "فلسفة المكتب",
+       philosophyIntro: "يقوم مكتب النخب والكفاءات النسوية على فكرة أساسية مفادها أن القيمة الحقيقية لأي شبكة مهنية تكمن في نوعية أعضائها وليس في حجمها العددي.",
+       philosophyMain: "ولهذا السبب يركز المكتب على اختيار النخب والكفاءات بعناية وفق معايير نوعية تعكس الخبرة المهنية والحضور المجتمعي والقدرة على الإسهام الفاعل في العمل المشترك. إن الهدف ليس جمع أكبر عدد ممكن من المشاركات، بل بناء شبكة متماسكة من السيدات المتميزات القادرات على إحداث أثر حقيقي.",
+       criteriaHeading: "معايير الانضمام:",
+       criterion1: "التميز المهني أو العلمي",
+       criterion2: "الخبرة العملية في المجال التخصصي",
+       criterion3: "الحضور أو التأثير في الوسط المهني أو المجتمعي",
+       criterion4: "الرغبة في المشاركة بالمبادرات والأنشطة النوعية",
+       targetTitle: "من هن النخب المستهدفات؟",
+       targetIntro: "يستهدف المكتب السيدات المتميزات في مجالات متعددة:",
+       target1: "الأكاديميات والباحثات",
+       target2: "الطبيبات والمهندسات",
+       target3: "القانونيات والمتخصصات في الشأن العام",
+       target4: "سيدات الأعمال",
+       target5: "الإعلاميات والكاتبات والمثقفات",
+       target6: "الرياضيات والفنانات",
+       target7: "المختصات في الابتكار والتكنولوجيا",
+       target8: "صاحبات المهن والاستشارات المهنية",
+       targetEnd: "يقوم المكتب على مبدأ تنوع التخصصات باعتباره مصدر قوة، حيث يخلق تنوع الخبرات مجالاً غنياً بالمعرفة والرؤى المختلفة.",
+       methodTitle: "منهجية العمل",
+       methodIntro: "يعتمد المكتب في عمله على منهجية تقوم على التكامل بين التخصصات والتعاون بين الخبرات، من خلال مسارين رئيسيين:",
+       specializedTitle: "أولاً: لقاءات النخب المتخصصة",
+       specializedIntro: "بهدف تنظيم لقاءات تجمع السيدات من التخصص الواحد:",
+       specialized1: "التعارف المهني بين المختصات",
+       specialized2: "تبادل الخبرات المهنية",
+       specialized3: "مناقشة التحديات المشتركة في المجال التخصصي",
+       specialized4: "بناء علاقات وشراكات مهنية بين المشاركات",
+       crossTitle: "ثانياً: جلسات الحوار بين التخصصات المختلفة",
+       crossIntro: "إلى جانب اللقاءات التخصصية، ينظم المكتب جلسات حوارية تجمع نخبة من تخصصات متعددة لمناقشة القضايا المجتمعية والمهنية العامة:",
+       cross1: "تبادل الرؤى بين التخصصات المختلفة",
+       cross2: "طرح الأفكار والمبادرات",
+       cross3: "مناقشة التحديات المجتمعية",
+       cross4: "المساهمة في صياغة حلول واقعية لها",
+       programsTitle: "برامج وأنشطة المكتب",
+       programsIntro: "يسعى المكتب إلى إطلاق مجموعة من البرامج والأنشطة التي تعزز دور النخب النسوية في المجتمع:",
+       program1Title: "استضافة الشخصيات المؤثرة",
+       program1Intro: "تنظيم لقاءات حوارية مع شخصيات مؤثرة في مجالات مختلفة:",
+       program1Item1: "الشخصيات السياسية",
+       program1Item2: "الشخصيات الأكاديمية",
+       program1Item3: "الشخصيات الرياضية",
+       program1Item4: "الشخصيات الثقافية والفنية",
+       program1Item5: "الشخصيات النسوية المؤثرة",
+       program2Title: "اللقاءات التخصصية",
+       program2Text: "تنظيم لقاءات تجمع النخب من التخصص الواحد بهدف بناء شبكة علاقات مهنية وتبادل الخبرات والتعاون بين المختصات.",
+       program3Title: "اللقاءات الحوارية للنخب",
+       program3Text: "جلسات حوارية دورية تجمع الكفاءات النسوية من تخصصات مختلفة لمناقشة القضايا المجتمعية والمهنية وطرح الأفكار والحلول.",
+       program4Title: "الورش التدريبية والتثقيفية",
+       program4Intro: "تنظيم ورش عمل متخصصة تسهم في:",
+       program4Item1: "تطوير القدرات المهنية",
+       program4Item2: "تعزيز المهارات القيادية",
+       program4Item3: "تبادل الخبرات العملية",
+       program4Item4: "دعم المسار المهني للنخب المشاركة",
+       program5Title: "الندوات والحوارات العامة",
+       program5Text: "تنظيم والمشاركة في ندوات عامة وخاصة تناقش قضايا اجتماعية وثقافية واقتصادية ذات اهتمام عام.",
+       program6Title: "المبادرات المجتمعية",
+       program6Text: "تبني وتنفيذ مبادرات ونشاطات مجتمعية تهدف إلى خدمة المجتمع وتعزيز دور المرأة المتخصصة في العمل العام.",
+       program7Title: "دعم الأفكار والمبادرات النوعية",
+       program7Text: "يتيح المكتب للمشاركات طرح أفكار ومبادرات جديدة، والعمل على دعم المبادرات القابلة للتطبيق والتي تحمل قيمة مضافة للمجتمع.",
+       benefitsTitle: "فوائد الانضمام إلى شبكة النخب",
+       benefit1: "التعارف والتواصل مع نخبة من السيدات المتميزات",
+       benefit2: "بناء علاقات وشراكات مهنية جديدة",
+       benefit3: "المشاركة في اللقاءات الحوارية والندوات والفعاليات النوعية",
+       benefit4: "تبادل الخبرات المهنية والمعرفية",
+       benefit5: "المساهمة في المبادرات المجتمعية",
+       benefit6: "المشاركة في مشاريع وأنشطة ذات أثر مجتمعي",
+       servicesTitle: "خدماتنا",
+       service1Title: "الاستشارات المهنية",
+       service1Text: "تقديم استشارات متخصصة في مختلف المجالات من قبل كفاءات متميزة.",
+       service2Title: "برامج التطوير",
+       service2Text: "تنظيم ورش عمل وبرامج تدريبية لتطوير المهارات والقدرات.",
+       service3Title: "الشراكات والتعاون",
+       service3Text: "بناء شراكات استراتيجية مع المؤسسات والجهات الحكومية وغير الحكومية.",
+       service4Title: "شبكة التواصل",
+       service4Text: "إنشاء منصة للتواصل والتفاعل بين النخب والكفاءات النسوية.",
+       contactUsTitle: "تواصلي معنا",
+       emailLabel: "البريد الإلكتروني",
+       locationLabel: "الموقع",
+       locationText: "بغداد - العراق",
+       clickToOpen: "اضغطي على الأيقونات أدناه لفتح التطبيقات والتواصل معنا مباشرة",
+       whatsappLabel: "واتس آب",
+       callLabel: "اتصل مباشرة",
+       followTitle: "تابعينا على وسائل التواصل",
+       followIntro: "اضغطي على أي أيقونة أدناه لمتابعتنا والبقاء على تواصل معنا",
+       fbLabel: "فيسبوك",
+       igLabel: "انستغرام",
+       twLabel: "إكس",
+       liLabel: "لينكد إن",
+       tgLabel: "تلغرام",
+       ytLabel: "يوتيوب",
+       ttLabel: "تيك توك",
+       copyright: "© 2026 مكتب النخب والكفاءات النسوية. جميع الحقوق محفوظة.",
+       articlesTitle: "مقالات النخب",
+       noArticlesText: "لا توجد مقالات حتى الآن",
+       addArticleTitle: "إضافة مقالة جديدة",
+       articleAuthorLabel: "اسم الكاتبة",
+       articleTitleLabel: "عنوان المقالة",
+       articleFileLabel: "رفع ملف PDF",
+       articlePasswordLabel: "الرمز السري",
+       submitButtonText: "نشر المقالة",
+       aboutTitle: "من نحن و أهدافنا و رؤيتنا و فلسفة المكتب",
+     },
+     en: {
+       title: "Elite Women Competencies Office",
+       subtitle: "Towards Empowering Women and Building the Future",
+       navAbout: "About Us",
+       navElite: "Target Elite",
+       navMethodology: "Methodology",
+       navPrograms: "Programs",
+       navBenefits: "Benefits",
+       navServices: "Services",
+       navArticles: "Articles",
+       navContact: "Contact",
+       aboutTitle: "About Us, Our Goals, Vision and Office Philosophy",
+       foundationTitle: "Founding Idea",
+       foundationP1: "Our community includes many distinguished elite and female competencies in various fields and specializations, whether in the academic, administrative, consulting or professional fields and arts. The Iraqi woman has proven her ability to achieve prominent professional and cognitive presence in various fields.",
+       foundationP2: "However, these energies often work individually and separately, despite their experience, influence and real potential to contribute to community development. From this perspective, the Elite Women Competencies Office was established to be a gathering space for these energies, an interactive platform that brings together distinguished women from different specializations within an organized framework that enables cooperation, knowledge exchange and joint work.",
+       foundationP3: "The aim of this office is not merely to create an elite gathering, but to build a quality women's network capable of producing initiatives, ideas and projects with a positive impact on society.",
+       articleTitlePlaceholder: "Example: Women and Professional Development",
+       authorPlaceholder: "Example: Dr. Fatima Ahmed",
+       passwordPlaceholder: "Enter your password",
+       visionTitle: "Vision",
+       visionText: "Building a leading women's network that includes an elite of female competencies and experiences from various specializations, working within an institutional framework that promotes the role of the specialized woman in society and contributes to supporting initiatives with positive impact.",
+       missionTitle: "Mission",
+       missionText: "Attracting, organizing and empowering female competencies from various fields, providing an interactive environment that promotes cooperation and knowledge exchange, and transforming individual experiences into collective energies capable of initiative and influence.",
+       philosophyTitle: "Office Philosophy",
+       philosophyIntro: "The Elite Women Competencies Office is based on a fundamental idea that the true value of any professional network lies in the quality of its members, not in its numerical size.",
+       philosophyMain: "For this reason, the office focuses on carefully selecting elite and competencies according to quality standards that reflect professional experience, community presence and the ability to contribute effectively to joint work. The goal is not to gather the largest possible number of participants, but to build a cohesive network of distinguished women capable of creating real impact.",
+       criteriaHeading: "Membership Criteria:",
+       criterion1: "Professional or scientific excellence",
+       criterion2: "Practical experience in the specialized field",
+       criterion3: "Presence or influence in professional or community circles",
+       criterion4: "Desire to participate in quality initiatives and activities",
+       targetTitle: "Who Are the Target Elite?",
+       targetIntro: "The office targets distinguished women in multiple fields:",
+       target1: "Academics and researchers",
+       target2: "Doctors and engineers",
+       target3: "Lawyers and public affairs specialists",
+       target4: "Female entrepreneurs",
+       target5: "Media professionals, writers and intellectuals",
+       target6: "Female athletes and artists",
+       target7: "Innovation and technology specialists",
+       target8: "Professional consultants and service providers",
+       targetEnd: "The office is based on the principle of specialization diversity as a source of strength, as diverse experiences create a rich field of knowledge and different perspectives.",
+       methodTitle: "Work Methodology",
+       methodIntro: "The office relies on a methodology based on integration between specializations and cooperation between experiences, through two main paths:",
+       specializedTitle: "First: Specialized Elite Meetings",
+       specializedIntro: "Aiming to organize meetings that bring together women from the same specialization:",
+       specialized1: "Professional networking between specialists",
+       specialized2: "Exchange of professional experience",
+       specialized3: "Discussion of common challenges in the specialized field",
+       specialized4: "Building professional relationships and partnerships between participants",
+       crossTitle: "Second: Dialogue Sessions Between Different Specializations",
+       crossIntro: "In addition to specialized meetings, the office organizes dialogue sessions that bring together elite from multiple specializations to discuss societal and professional issues:",
+       cross1: "Exchange of perspectives between different specializations",
+       cross2: "Presenting ideas and initiatives",
+       cross3: "Discussing societal challenges",
+       cross4: "Contributing to formulating realistic solutions",
+       programsTitle: "Office Programs and Activities",
+       programsIntro: "The office seeks to launch a range of programs and activities that promote the role of female elite in society:",
+       program1Title: "Hosting Influential Figures",
+       program1Intro: "Organizing dialogue meetings with influential figures in various fields:",
+       program1Item1: "Political figures",
+       program1Item2: "Academic figures",
+       program1Item3: "Sports figures",
+       program1Item4: "Cultural and artistic figures",
+       program1Item5: "Influential female figures",
+       program2Title: "Specialized Meetings",
+       program2Text: "Organizing meetings that bring together elite from the same specialization to build professional networks, exchange experiences and promote cooperation between specialists.",
+       program3Title: "Dialogue Meetings for Elite",
+       program3Text: "Periodic dialogue sessions that bring together female competencies from different specializations to discuss societal and professional issues and present ideas and solutions.",
+       program4Title: "Training and Educational Workshops",
+       program4Intro: "Organizing specialized workshops that contribute to:",
+       program4Item1: "Developing professional skills",
+       program4Item2: "Promoting leadership skills",
+       program4Item3: "Exchanging practical experience",
+       program4Item4: "Supporting the professional path of participating elite",
+       program5Title: "Seminars and Public Dialogues",
+       program5Text: "Organizing and participating in public and private seminars discussing social, cultural and economic issues of general interest.",
+       program6Title: "Community Initiatives",
+       program6Text: "Adopting and implementing community initiatives and activities aimed at serving society and promoting the role of specialized women in public work.",
+       program7Title: "Supporting Quality Ideas and Initiatives",
+       program7Text: "The office allows participants to present new ideas and initiatives and work to support applicable initiatives that add value to society.",
+       benefitsTitle: "Benefits of Joining the Elite Network",
+       benefit1: "Networking with an elite group of distinguished women",
+       benefit2: "Building new professional relationships and partnerships",
+       benefit3: "Participating in dialogue meetings, seminars and quality events",
+       benefit4: "Exchanging professional and knowledge expertise",
+       benefit5: "Contributing to community initiatives",
+       benefit6: "Participating in projects and activities with community impact",
+       servicesTitle: "Our Services",
+       service1Title: "Professional Consultations",
+       service1Text: "Providing specialized consultations in various fields by distinguished competencies.",
+       service2Title: "Development Programs",
+       service2Text: "Organizing workshops and training programs to develop skills and abilities.",
+       service3Title: "Partnerships and Cooperation",
+       service3Text: "Building strategic partnerships with institutions, government and non-governmental agencies.",
+       service4Title: "Communication Network",
+       service4Text: "Creating a platform for communication and interaction between female elite and competencies.",
+       contactUsTitle: "Contact Us",
+       emailLabel: "Email",
+       locationLabel: "Location",
+       locationText: "Baghdad - Iraq",
+       clickToOpen: "Click the icons below to open applications and contact us directly",
+       whatsappLabel: "WhatsApp",
+       callLabel: "Call Directly",
+       followTitle: "Follow Us on Social Media",
+       followIntro: "Click any icon below to follow us and stay in touch",
+       fbLabel: "Facebook",
+       igLabel: "Instagram",
+       twLabel: "X",
+       liLabel: "LinkedIn",
+       tgLabel: "Telegram",
+       ytLabel: "YouTube",
+       ttLabel: "TikTok",
+       copyright: "© 2026 Elite Women Competencies Office. All rights reserved.",
+       articlesTitle: "Elite Articles",
+       noArticlesText: "No articles yet",
+       addArticleTitle: "Add New Article",
+       articleAuthorLabel: "Author Name",
+       articleTitleLabel: "Article Title",
+       articleFileLabel: "Upload PDF File",
+       articlePasswordLabel: "Password",
+       submitButtonText: "Publish Article",
+     },
+     ku: {
+       title: "دەفتەری بژیوەندی ژنانی شارەزا",
+       subtitle: "بۆ ئاستی کردنی ژنانی نێو کۆمەڵگە",
+       navAbout: "دەربارەی ئێمە",
+       navElite: "نخبەکانی بۆ کێ",
+       navMethodology: "ڕێبازی کاری",
+       navPrograms: "پرۆگرام",
+       navBenefits: "بەرکاری",
+       navServices: "خزمەتگوزاریمان",
+       navArticles: "نووسین",
+       navContact: "بڕۆ بڵاویتۆ",
+       aboutTitle: "دەربارەی ئێمە، بیرکردنەوەی ئێمە، بینینی ئێمە و فەلسەفەی دەفتەر",
+       foundationTitle: "ئیدیاکانی دامەزراندن",
+       foundationP1: "کۆمەڵگەی ئێمە بۆ خۆی دەگرتەوە ژمارەیەکی زۆری بژیوەندی ژنانی شارەزا کە بە شێوەیەکی جودا لە یەکتر کار دەکەن لە جۆرەجۆری بابەتەکاندا وە شارستانیگەری پ. پیاویسینە بە دیماندنی کاریگەری خۆی لە بارۆدۆخە جیاجیاکاندا.",
+       foundationP2: "بەڵام ئەم هێزانە بەشێوەیەک تایبەتمەندی یەکجار کار دەکەن کاتێک کە پێچەوانەوە هەبووبێت هیچ جۆرە کاریگەری و تێگەیشتن. لەم نیحەیەوە دامەزراندنی دەفتەری بژیوەندی ژنانی شارەزا وا بوو کە ئەگەری بۆ خۆی بکات بۆ ئەم هێزانە، پڵاتفۆرمێکی ئیتراکتیڤ کە کۆ دەکات ژنانی شارەزا لە جۆرەجۆری بابەتەکاندا لەنێو چوارچێوەیەکی کە هەبووبێت موڵک بۆ ھاوکاری و پێبیستی زانیاریی و کاری پێکەوە.",
+       foundationP3: "مەبەستی ئەم دەفتەرە نەبوومانی تەنها جۆرێک لە کۆمەڵکاری شارەزاکاندا، بەڵکو درووستکردنی تۆڕێکی ژنانی کوالیتی کە بتوانێت دروستبکات بیرکردنەوە و فێرکاری و پروژەکان کە بە کاریگەری بۆ کۆمەڵگە.",
+       articleTitlePlaceholder: "نمونە: ژنان و بەرتری کاری",
+       authorPlaceholder: "نمونە: د. فاتیمە احمد",
+       passwordPlaceholder: "تێپاسی داخل بکە",
+       visionTitle: "بینین",
+       visionText: "درووستکردنی تۆڕێکی ژنانی پێشسۆزی کە دەگرتەوە نخبەیەکی لە بژیوەندی ژنانی شارەزا لە جۆرەجۆری بابەتەکاندا، کە کار دەکەن لەنێو چوارچێوەیەکی مامۆستایی کە پاڵبەر دەکات بەرپرسیاری ژنی شارەزا لە کۆمەڵگە و کمیکەری بۆ پاڵپشتی کاری ئیجابی.",
+       missionTitle: "ماموستایەتی",
+       missionText: "کێشکردنی بژیوەندی ژنانی شارەزا لە جۆرەجۆری بابەتەکاندا، دانانی ژینگەیەکی ئیتراکتیڤ کە پاڵبەر دەکات ھاوکاری و پێبیستی زانیاریی، گۆڕینی تێگەیشتنی یەکفرەتییە بۆ هێزەکانی کۆمیوستی کە بتوانن بکەن بیرکردنەوە و کاریگەری.",
+       philosophyTitle: "فەلسەفەی دەفتەر",
+       philosophyIntro: "دەفتەری بژیوەندی ژنانی شارەزا دامەزراوە لەسەر بیرۆکەیەکی سەرەکی کە کوالیتی ئەندامی تۆڕە، نەک ژمارەی زۆری ئەندامی.",
+       philosophyMain: "بۆیە دەفتەرە تێدەپەڕ دەکات لە هەڵبژاردنی بژیوەندی ژنانی شارەزا بە هەڵدەستان لەسەر بنیاتی کوالیتی کە نوێنەری بێت لە تێگەیشتنی کاری، بەرپرسیاری کۆمەڵگە و توانای کاری کۆمیوستی. مەبەستەکە نیە پێیتێ ئەوەی زۆری کردارەکان، بەڵکو دروستکردنی تۆڕێکی ئەندامی کە شارەزا بن و بتوانن بکەن کاریگەری.",
+       criteriaHeading: "بنیاتی بەشداری:",
+       criterion1: "بەرتری کاری یان زانستی",
+       criterion2: "تێگەیشتنی کاری لە بابەتی شارستانیگەریی",
+       criterion3: "بەرپرسیاری یان کاریگەری لە کۆمەڵگە",
+       criterion4: "حەزی بە بەشداری لە بیرکردنەوە و چالاکی کوالیتی",
+       targetTitle: "نخبەکانی بۆ کێ?",
+       targetIntro: "دەفتەرە مستی دەکات ژنانی شارەزای لە بابەتەکانی جۆرەجۆری:",
+       target1: "پۆلیمراندە و لێکۆڵەران",
+       target2: "پزیشکەکان و ئەندازیاران",
+       target3: "ڕاسپاردەری قانوون و پسپۆڕەکانی کارە گشتی",
+       target4: "ژنانی کاروباری",
+       target5: "ڕاپێدەریران، نووسەران و تێگەیشتوان",
+       target6: "میلیتاریان و هونەرمەندان",
+       target7: "پسپۆڕەکانی نووێ و تەکنۆلۆجیا",
+       target8: "پسپۆڕەکانی کاری مووڕایی ڕاوێژی",
+       targetEnd: "دەفتەرە بنیات دەکات لەسەر بنیاتی جیاوازی شارستانیگەریی، کە جیاوازی تێگەیشتنی دروستی دەکات بۆ ژینگەیەکی تێرۆ بە زانیاری و دیمەنی جیاجیا.",
+       methodTitle: "ڕێبازی کاری",
+       methodIntro: "دەفتەرە پشتبەستن دەکات لەسەر ڕێبازی کە بنیات دراوە لەسەر ئیکەی شارستانیگەریی و ھاوکاری، لە ڕێگەی دوو ڕێچکەی سەرەکی:",
+       specializedTitle: "یەکەم: کۆدانی نخبەی شارستانیگەریی",
+       specializedIntro: "مەبەستی دامەزراندنی کۆدانی کە کۆ دەکات ژنانی لە شارستانیگەریی یەک:",
+       specialized1: "نێوان ناسیناسی کاری",
+       specialized2: "پێبیستی تێگەیشتنی کاری",
+       specialized3: "گفتوگۆی دژوار لە بابەتی شارستانیگەریی",
+       specialized4: "دروستکردنی پەیوەندی و ھاوچۆیی کاری",
+       crossTitle: "دووەم: دانیشتنە گفتوگۆیی نێوان شارستانیگەریەکانی جیاجیا",
+       crossIntro: "لەتێکەڵگا کۆدانە تایبەتیەکانەوە، دەفتەرە ئۆرگانایز دەکات دانیشتنە گفتوگۆیی کە کۆ دەکات نخبە لە شارستانیگەریەکانی جۆرەجۆری بۆ گفتوگۆی کێشە کۆمەڵگە و کاریی:",
+       cross1: "پێبیستی دیمەنی نێوان شارستانیگەریەکان",
+       cross2: "پێشکەشی بیرۆکە و بیرکردنەوە",
+       cross3: "گفتوگۆی دژوار و چەشندێکی کۆمەڵگە",
+       cross4: "کمیکەری بۆ شکردنەوەی چارەسەری ڕاستیکی",
+       programsTitle: "پرۆگرام و چالاکی دەفتەر",
+       programsIntro: "دەفتەرە هیوا دەکات بە ئۆرگانایز کردنی کۆمەڵە پرۆگراماندا و چالاکی کە پاڵبەر دەکات بەرپرسیاری نخبەی ژنانی لە کۆمەڵگە:",
+       program1Title: "کۆدانی کاریگەری مووڕایی",
+       program1Intro: "ئۆرگانایز کردنی کۆدانە گفتوگۆیی کە کۆ دەکات کاریگەری لە بابەتەکانی جۆرەجۆری:",
+       program1Item1: "کاریگەری پۆلیتیکی",
+       program1Item2: "کاریگەری پۆلیمراندی",
+       program1Item3: "کاریگەری میلیتاری",
+       program1Item4: "کاریگەری فەرهەنگی و هونەری",
+       program1Item5: "کاریگەری ژنانی نوێ",
+       program2Title: "کۆدانە شارستانیگەریی",
+       program2Text: "ئۆرگانایز کردنی کۆدانی کە کۆ دەکات نخبە لە شارستانیگەریی یەک بۆ دروستکردنی تۆڕی کاری، پێبیستی تێگەیشتن و ھاوکاری.",
+       program3Title: "کۆدانی گفتوگۆی نخبە",
+       program3Text: "دانیشتنی گفتوگۆیی بێ هەتایی کە کۆ دەکات بژیوەندی ژنانی لە شارستانیگەریەکانی جۆرەجۆری بۆ گفتوگۆی کێشە کۆمەڵگە و کاریی و پێشکەشی بیرۆکە.",
+       program4Title: "وێرکشۆپ و فێرکاری",
+       program4Intro: "ئۆرگانایز کردنی وێرکشۆپی شارستانیگەریی کە کمیکی دەکات لە:",
+       program4Item1: "بەرتری کردنی توانای کاری",
+       program4Item2: "پاڵپشتی یاریتی سەرپەرشتی",
+       program4Item3: "پێبیستی تێگەیشتنی کاری",
+       program4Item4: "پاڵپشتی ڕێچکەی کاری نخبە",
+       program5Title: "سیمینار و گفتوگۆی گشتی",
+       program5Text: "ئۆرگانایز کردن و بەشداری لە سیمینارە گشتی و تایبەتی کە گفتوگۆی کردارە کۆمەڵگە و فەرهەنگی و ئابووری.",
+       program6Title: "بیرکردنەوە کۆمەڵگە",
+       program6Text: "گرتنی و ئەنجام دانی بیرکردنەوە و چالاکی کۆمەڵگە کە مەبەست بۆی ئەو ئە بە خزمەتی کۆمەڵگە و پاڵبەری بەرپرسیاری ژنی شارەزا.",
+       program7Title: "پاڵپشتی بیرۆکە و بیرکردنەوە کوالیتی",
+       program7Text: "دەفتەرە مووڵک دەکات بۆ ئەندامەکان کە بیرۆکە و بیرکردنەوەی نوێ پێشکەشی بکەن، و کاری لەسەر پاڵپشتی بیرکردنەوەی کە بتوانن بیاتە مردنی و هێزی زیادە بۆ کۆمەڵگە.",
+       benefitsTitle: "بەرکاری بەشداری لە تۆڕی نخبە",
+       benefit1: "ناسیناسی و گریمانەی نخبەی ژنانی شارەزا",
+       benefit2: "دروستکردنی پەیوەندی و ھاوچۆیی کاری نوێ",
+       benefit3: "بەشداری لە کۆدانی گفتوگۆیی و سیمینار و چالاکی کوالیتی",
+       benefit4: "پێبیستی تێگەیشتنی کاری و زانیاری",
+       benefit5: "کمیکەری لە بیرکردنەوە کۆمەڵگە",
+       benefit6: "بەشداری لە پروژە و چالاکی کە کاریگەری کۆمەڵگە",
+       servicesTitle: "خزمەتگوزاریمان",
+       service1Title: "ڕاوێژی کاری",
+       service1Text: "دانانی ڕاوێژی شارستانیگەریی لە جۆرەجۆری بابەتەکان لەلایەن بژیوەندی شارەزاوە.",
+       service2Title: "پرۆگرامی بەرتری",
+       service2Text: "ئۆرگانایز کردنی وێرکشۆپ و پرۆگرامی فێرکاری بۆ بەرتری توانا.",
+       service3Title: "ھاوچۆیی و ھاوکاری",
+       service3Text: "دروستکردنی ھاوچۆیی سترateجی لەگەڵ مامۆستایەتی و رێکخراوی حکوومی و نەحکوومی.",
+       service4Title: "تۆڕی گریمانە",
+       service4Text: "دروستکردنی پڵاتفۆرمێک بۆ گریمانە و ئیتراکت نێوان نخبە و بژیوەندی ژنانی شارەزا.",
+       contactUsTitle: "بڕۆ بڵاویتۆ",
+       emailLabel: "ئیمێیل",
+       locationLabel: "شوێن",
+       locationText: "بەغداد - عێراق",
+       clickToOpen: "لکە ئیکۆنەکان خوارەوە بۆ کردنەوەی جۆرەبەرنامەکان و گریمانە کردن",
+       whatsappLabel: "واتس ئاپ",
+       callLabel: "پەیوەندی براوی",
+       followTitle: "شوێنی ئێمە بکر لە پشتیوانی گریمانە",
+       followIntro: "لکە ھەر یەک ئیکۆنەکان خوارەوە بۆ شوێنی ئێمە و بجووی لەگەڵ ئێمە",
+       fbLabel: "فیسبووک",
+       igLabel: "ئینستاگرام",
+       twLabel: "ئێکس",
+       liLabel: "لینکد ئین",
+       tgLabel: "تێلیگرام",
+       ytLabel: "یوتیوب",
+       ttLabel: "تیک توک",
+       copyright: "© 2026 دەفتەری بژیوەندی ژنانی شارەزا. ھەموو حەقیقە پارێزراون.",
+       articlesTitle: "نووسینی نخبە",
+       noArticlesText: "هیچ نووسین نیە",
+       addArticleTitle: "زیادکردنی نووسینی نوێ",
+       articleAuthorLabel: "ناوی نووسەر",
+       articleTitleLabel: "سەرپەرچاوی نووسین",
+       articleFileLabel: "بار کردنی فایلی PDF",
+       articlePasswordLabel: "تێپاس",
+       submitButtonText: "بڵاوی کردنی نووسین",
+     }
+   };
+
+   let currentLanguage = 'ar';
+
+   function updatePageContent() {
+     const t = translations[currentLanguage];
+     
+     // Create a mapping of all element IDs to translation keys
+     const allElements = {
+       'site-title': 'title',
+       'site-subtitle': 'subtitle',
+       'about-title': 'aboutTitle',
+       'foundation-title': 'foundationTitle',
+       'foundation-p1': 'foundationP1',
+       'foundation-p2': 'foundationP2',
+       'foundation-p3': 'foundationP3',
+       'vision-title': 'visionTitle',
+       'vision-text': 'visionText',
+       'mission-title': 'missionTitle',
+       'mission-text': 'missionText',
+       'philosophy-title': 'philosophyTitle',
+       'philosophy-intro': 'philosophyIntro',
+       'philosophy-main': 'philosophyMain',
+       'criteria-heading': 'criteriaHeading',
+       'criterion-1': 'criterion1',
+       'criterion-2': 'criterion2',
+       'criterion-3': 'criterion3',
+       'criterion-4': 'criterion4',
+       'target-title': 'targetTitle',
+       'target-intro': 'targetIntro',
+       'target-1': 'target1',
+       'target-2': 'target2',
+       'target-3': 'target3',
+       'target-4': 'target4',
+       'target-5': 'target5',
+       'target-6': 'target6',
+       'target-7': 'target7',
+       'target-8': 'target8',
+       'target-end': 'targetEnd',
+       'method-title': 'methodTitle',
+       'method-intro': 'methodIntro',
+       'specialized-title': 'specializedTitle',
+       'specialized-intro': 'specializedIntro',
+       'specialized-1': 'specialized1',
+       'specialized-2': 'specialized2',
+       'specialized-3': 'specialized3',
+       'specialized-4': 'specialized4',
+       'cross-title': 'crossTitle',
+       'cross-intro': 'crossIntro',
+       'cross-1': 'cross1',
+       'cross-2': 'cross2',
+       'cross-3': 'cross3',
+       'cross-4': 'cross4',
+       'programs-title': 'programsTitle',
+       'programs-intro': 'programsIntro',
+       'program-1-title': 'program1Title',
+       'program-1-intro': 'program1Intro',
+       'program-1-item-1': 'program1Item1',
+       'program-1-item-2': 'program1Item2',
+       'program-1-item-3': 'program1Item3',
+       'program-1-item-4': 'program1Item4',
+       'program-1-item-5': 'program1Item5',
+       'program-2-title': 'program2Title',
+       'program-2-text': 'program2Text',
+       'program-3-title': 'program3Title',
+       'program-3-text': 'program3Text',
+       'program-4-title': 'program4Title',
+       'program-4-intro': 'program4Intro',
+       'program-4-item-1': 'program4Item1',
+       'program-4-item-2': 'program4Item2',
+       'program-4-item-3': 'program4Item3',
+       'program-4-item-4': 'program4Item4',
+       'program-5-title': 'program5Title',
+       'program-5-text': 'program5Text',
+       'program-6-title': 'program6Title',
+       'program-6-text': 'program6Text',
+       'program-7-title': 'program7Title',
+       'program-7-text': 'program7Text',
+       'benefits-title': 'benefitsTitle',
+       'benefit-1': 'benefit1',
+       'benefit-2': 'benefit2',
+       'benefit-3': 'benefit3',
+       'benefit-4': 'benefit4',
+       'benefit-5': 'benefit5',
+       'benefit-6': 'benefit6',
+       'services-title': 'servicesTitle',
+       'service-1-title': 'service1Title',
+       'service-1-text': 'service1Text',
+       'service-2-title': 'service2Title',
+       'service-2-text': 'service2Text',
+       'service-3-title': 'service3Title',
+       'service-3-text': 'service3Text',
+       'service-4-title': 'service4Title',
+       'service-4-text': 'service4Text',
+       'contact-us-title': 'contactUsTitle',
+       'email-label': 'emailLabel',
+       'location-label': 'locationLabel',
+       'location-text': 'locationText',
+       'click-to-open': 'clickToOpen',
+       'whatsapp-label': 'whatsappLabel',
+       'call-label': 'callLabel',
+       'follow-title': 'followTitle',
+       'follow-intro': 'followIntro',
+       'fb-label': 'fbLabel',
+       'ig-label': 'igLabel',
+       'tw-label': 'twLabel',
+       'li-label': 'liLabel',
+       'tg-label': 'tgLabel',
+       'yt-label': 'ytLabel',
+       'tt-label': 'ttLabel',
+       'copyright': 'copyright',
+       'articles-title': 'articlesTitle',
+       'no-articles-text': 'noArticlesText',
+       'add-article-title': 'addArticleTitle',
+       'article-title-label': 'articleTitleLabel',
+       'article-author-label': 'articleAuthorLabel',
+       'article-file-label': 'articleFileLabel',
+       'article-password-label': 'articlePasswordLabel',
+       'submit-button-text': 'submitButtonText',
+       'nav-about-link': 'navAbout',
+       'nav-elite-link': 'navElite',
+       'nav-methodology-link': 'navMethodology',
+       'nav-programs-link': 'navPrograms',
+       'nav-benefits-link': 'navBenefits',
+       'nav-services-link': 'navServices',
+       'nav-articles-link': 'navArticles',
+       'nav-contact-link': 'navContact',
+     };
+
+     for (const [id, key] of Object.entries(allElements)) {
+       const el = document.getElementById(id);
+       if (el && t[key]) {
+         el.textContent = t[key];
+       }
+     }
+
+     // Update input placeholders
+     document.getElementById('article-title').placeholder = t.articleTitlePlaceholder;
+     document.getElementById('article-author').placeholder = t.authorPlaceholder;
+     document.getElementById('article-password').placeholder = t.passwordPlaceholder;
+   }
+
+   function setLanguage(lang) {
+     currentLanguage = lang;
+     document.documentElement.dir = lang === 'ar' || lang === 'ku' ? 'rtl' : 'ltr';
+     document.documentElement.lang = lang;
+     
+     document.querySelectorAll('[id^="lang-"]').forEach(btn => {
+       btn.classList.remove('bg-amber-500/20', 'border-amber-400/50', 'text-amber-300');
+       btn.classList.add('bg-white/10', 'border-white/20', 'text-gray-300');
+     });
+     document.getElementById(`lang-${lang}`).classList.remove('bg-white/10', 'border-white/20', 'text-gray-300');
+     document.getElementById(`lang-${lang}`).classList.add('bg-amber-500/20', 'border-amber-400/50', 'text-amber-300');
+     
+     updatePageContent();
+     localStorage.setItem('preferredLanguage', lang);
+     lucide.createIcons();
+   }
+
+   window.addEventListener('DOMContentLoaded', () => {
+     if (!articlesLoaded) {
+       const saved = localStorage.getItem('articlesData');
+       if (saved) {
+         try {
+           articles = JSON.parse(saved);
+         } catch (e) {
+           console.error('Error loading articles:', e);
+           articles = [];
+         }
+       } else {
+         // Add Dr. Zainab's article as the first article
+         const zainabArticle = {
+           id: 1,
+           title: 'وقف إطلاق النار بين منطق التصعيد وحدود الردع - قراءة تحليلية',
+           author: 'د. زينب حاتم',
+           fileName: 'Dr_Zainab_Hatem_Article.pdf',
+           date: new Date().toLocaleDateString('ar-SA'),
+           fullContent: `
+<div class="prose prose-invert max-w-none">
+  <div class="mb-6">
+    <h3 class="text-amber-300 font-bold text-xl mb-2">قراءة تحليلية</h3>
+  </div>
+
+  <div class="space-y-4 text-gray-300 leading-relaxed">
+    <p>
+      شهدت لحظة وقف إطلاق النار في خضم صراع متصاعد تحولا نوعيا في سلوك الأطراف، إذ لم يكن هذا التحول وليد مبادرة سلمية تقليدية، بل نتيجة مباشرة لتراكم عناصر الضغط والتصعيد التي بلغت مستوى الأمر الذي يدفع الأطراف حتى في ذروة القوة إلى البحث عن شكل من أشكال التقييد أو التهدئة لتفادي الانهيار.
+    </p>
+
+    <p>
+      يمكن استحضار تصور توماس هوبز عن حالة "حرب الجميع ضد الجميع"، حيث يؤدي غياب الضبط إلى فوضى شاملة، سرعان ما اصطدم بسقف واقعي، تمثل في محدودية القدرة على تحقيق حسم سريع، مقابل اتساع دائرة المخاطر. وهنا في المراحل الأولى، اتسمت المواجهة بتبادل الضربات ومحاولات فرض الإرادة عبر أدوات القوة الصلبة، مع سعي كل طرف إلى تحسين موقعه التفاوضي ميدانيا. غير أن هذا النمط من التصعيد
+    </p>
+
+    <p>
+      الردع الذي يمكن فهمه في ضوء أطروحات توماس شيلينغ، الذي يؤكد أن "القوة الحقيقية لا تكمن في استخدامها، بل في القدرة على التهديد بها بشكل مقنع"، حيث يتحقق التوازن عبر إدراك متبادل لحجم الخسارة المحتملة.
+    </p>
+
+    <p>
+      السياق، لعبت التهديدات ذات الطابع الوجودي دورا حاسما في تسريع التحول نحو التهدئة. وهذا ما يتقاطع مع منطق منسوب التهديد، بدأ يتشكل إدراك ضمني بأن الصراع يتجه نحو نقطة حرجة قد تفضي إلى انفلات شامل. في هذا ومع ارتفاع
+    </p>
+
+    <p>
+      فالتدخل في صراعات عالية التعقيد لا يقاس فقط بمدى القدرة على التصعيد، بل بمدى القدرة على التحكم بمآلاته. أن إدارة الصراع أكثر أهمية من حسمه، وأن الاستقرار الدولي يقوم على توازن دقيق بين القوى لا على انتصار مطلق.
+    </p>
+
+    <p>
+      النار، فيمكن قراءته ضمن إطار أوسع من البراغماتية الاستراتيجية، وهو ما ينسجم مع مقاربة هنري كيسنجر الذي يرى على القوة، بل على "توافق ضمني" يحفظ لكل طرف حدا أدنى من الأمان، حتى وإن ظل الصراع قائما في العمق.
+    </p>
+
+    <p>
+      طبيعة التفاهمات غير المعلنة التي ترافق وقف إطلاق النار تعكس ما أشار إليه جون لوك من أن الاستقرار لا يقوم فقط بوسائل أخرى"، ما يعني أن التهدئة ليست نهاية للصراع، بل إعادة توزيعه داخل بنى أقل عنفا وأكثر تنظيما. كما أن
+    </p>
+
+    <p>
+      التوازن"، وهو ما يلتقي مع فكرة ميشيل فوكو الذي قلب معادلة كلاوزفيتز معتبرا أن "السياسة هي استمرار للحرب ومن زاوية أعمق، يمكن فهم هذه اللحظة بوصفها انتقالا من منطق الصدام إلى منطق "إدارة
+    </p>
+
+    <p>
+      وهو تصور قريب من فهم نيكولا مكيافيلي للسلطة بوصفها قدرة على التكيف مع المتغيرات لا مجرد فرض الإرادة. "الدولة المرنة" التي لا تقاس قوتها فقط بقدرتها على الهجوم، بل بقدرتها على امتصاص الصدمات وإعادة التموضع،
+    </p>
+
+    <p>
+      إدارة التوازن، وهو ما يعكس إدراكا مشتركا بأن كلفة الاستمرار تفوق عوائد التصعيد. وفي هذا الإطار تبرز فكرة بناء على ذلك، يمكن القول إن وقف إطلاق النار يمثل انتقالا من مرحلة الصدام المفتوح إلى مرحلة
+    </p>
+
+    <p>
+      تعيد إنتاج الصراع بأشكال أقل حدة، لكنها لا تلغيه، بل تعيد تشكيله ضمن قواعد أكثر انضباطا وحدودا أكثر وضوحا. وعليه، فإن ما جرى لا يمكن اختزاله في كونه هدنة عابرة، بل هو تعبير عن لحظة توازن مؤقت، قد
+    </p>
+
+    <div class="bg-amber-500/10 border border-amber-400/30 rounded-lg p-4 mt-6">
+      <p class="text-sm text-amber-200 font-semibold mb-2">الكاتبة:</p>
+      <p class="text-amber-100">الدكتورة زينب حاتم — الحاصلة على شهادة الدكتوراه في العلوم السياسية، ونثمن هذه الكفاءة العلمية المتميزة، ونتطلع إلى مساهمتها الفاعلة في دعم المبادرات والبرامج الهادفة، بما يعزز دور النخب النسوية وبناء مسارات التطوير والتمكين.</p>
+      <p class="text-sm text-gray-400 mt-3">م.م. سارة كشكول | رئيسة مكتب النخب والكفاءات النسوية</p>
+    </div>
+  </div>
+</div>
+           `
+         };
+         articles = [zainabArticle];
+         localStorage.setItem('articlesData', JSON.stringify(articles));
+       }
+       
+       articlesLoaded = true;
+       renderArticles();
+     }
+     const saved = localStorage.getItem('preferredLanguage') || 'ar';
+     setLanguage(saved);
+   });
+
+   const ADMIN_PASSWORD = 'Elite@2026';
+
+   function addArticle(event) {
+     event.preventDefault();
+     
+     const title = document.getElementById('article-title').value.trim();
+     const author = document.getElementById('article-author').value.trim();
+     const password = document.getElementById('article-password').value.trim();
+     const fileInput = document.getElementById('article-file');
+     const file = fileInput.files[0];
+     const messageDiv = document.getElementById('password-message');
+
+     // التحقق من عدم ترك أي حقل فارغ
+     if (!title || !author || !file || !password) {
+       messageDiv.classList.remove('hidden', 'bg-green-500/20', 'border-green-400/50', 'text-green-200');
+       messageDiv.classList.add('bg-red-500/20', 'border-red-400/50', 'text-red-200', 'border');
+       messageDiv.innerHTML = `
+         <div class="flex items-center gap-3">
+           <i data-lucide="alert-circle" style="width: 20px; height: 20px;" class="flex-shrink-0"></i>
+           <p class="font-semibold">⚠️ من فضلك ملئي جميع الحقول المطلوبة</p>
+         </div>
+       `;
+       lucide.createIcons();
+       return;
+     }
+
+     const cleanPassword = password.trim();
+     
+     if (cleanPassword !== ADMIN_PASSWORD) {
+       messageDiv.classList.remove('hidden', 'bg-green-500/20', 'border-green-400/50', 'text-green-200');
+       messageDiv.classList.add('bg-red-500/20', 'border-red-400/50', 'text-red-200', 'border');
+       
+       const fileName = file.name;
+       const whatsappMessage = encodeURIComponent(
+         `🚨 *طلب نشر مقالة جديدة*\n\n` +
+         `*📄 العنوان:* ${title}\n` +
+         `*✍️ الكاتبة:* ${author}\n` +
+         `*📎 الملف:* ${fileName}\n\n` +
+         `الرجاء مراجعة ونشر المقالة`
+       );
+       
+       messageDiv.innerHTML = `
+         <div class="flex items-start gap-3">
+           <i data-lucide="lock" style="width: 20px; height: 20px;" class="flex-shrink-0 mt-0.5"></i>
+           <div class="flex-1">
+             <p class="font-semibold mb-3">🔐 رمز سري غير صحيح</p>
+             <div class="bg-white/5 rounded p-3 mb-3 text-sm">
+               <p class="mb-2"><strong>📋 تفاصيل المقالة:</strong></p>
+               <p class="text-xs mb-1">📄 <strong>العنوان:</strong> ${title}</p>
+               <p class="text-xs mb-1">✍️ <strong>الكاتبة:</strong> ${author}</p>
+               <p class="text-xs">📎 <strong>الملف:</strong> ${fileName}</p>
+             </div>
+             <a href="https://wa.me/9647759392919?text=${whatsappMessage}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded text-sm font-semibold transition">
+               <i data-lucide="send" style="width: 16px; height: 16px;"></i>
+               📱 إرسال للمالك عبر واتساب
+             </a>
+           </div>
+         </div>
+       `;
+       lucide.createIcons();
+       return;
+     }
+
+     messageDiv.classList.add('hidden');
+     messageDiv.innerHTML = '';
+
+     const reader = new FileReader();
+     reader.onload = function(e) {
+       const article = {
+         id: Date.now(),
+         title,
+         author,
+         fileName: file.name,
+         fileData: e.target.result,
+         date: new Date().toLocaleDateString(currentLanguage === 'ar' ? 'ar-SA' : 'en-US')
+       };
+
+       articles.unshift(article);
+       document.getElementById('article-form').reset();
+       renderArticles();
+       localStorage.setItem('articlesData', JSON.stringify(articles));
+     };
+
+     reader.readAsDataURL(file);
+   }
+
+   function openArticle(article) {
+     try {
+       // Open PDF in new tab/window
+       const link = document.createElement('a');
+       link.href = article.fileData;
+       link.target = '_blank';
+       link.rel = 'noopener noreferrer';
+       document.body.appendChild(link);
+       link.click();
+       
+       // Remove after click is processed
+       setTimeout(() => {
+         document.body.removeChild(link);
+       }, 200);
+     } catch (error) {
+       console.error('Error opening article:', error);
+       const messageDiv = document.getElementById('password-message');
+       messageDiv.classList.remove('hidden');
+       messageDiv.classList.add('bg-red-500/20', 'border-red-400/50', 'text-red-200', 'border');
+       messageDiv.innerHTML = `
+         <div class="flex items-center gap-3">
+           <i data-lucide="alert-circle" style="width: 20px; height: 20px;" class="flex-shrink-0"></i>
+           <p class="font-semibold">⚠️ حدث خطأ في فتح الملف. حاولي مرة أخرى</p>
+         </div>
+       `;
+       lucide.createIcons();
+     }
+   }
+
+   function renderArticles() {
+     const container = document.getElementById('articles-container');
+     const noArticles = document.getElementById('no-articles');
+
+     if (articles.length === 0) {
+       container.innerHTML = '<div id="no-articles" class="text-center py-8"><div class="w-16 h-16 bg-gradient-to-br from-amber-500/20 to-transparent rounded-full flex items-center justify-center mx-auto mb-4"><i data-lucide="book-open" style="width: 32px; height: 32px;" class="text-amber-300/50"></i></div><p id="no-articles-text" class="text-gray-400">لا توجد مقالات حتى الآن</p></div>';
+       updatePageContent();
+       lucide.createIcons();
+       return;
+     }
+
+     if (noArticles) noArticles.style.display = 'none';
+     container.innerHTML = articles.map((article, index) => `
+       <div class="bg-white/5 rounded-xl p-6 border border-amber-400/20 hover:border-amber-400/40 transition">
+         <div class="flex justify-between items-start mb-4">
+           <div class="flex-1">
+             <h3 class="text-lg font-bold text-amber-300 mb-1">
+               ${article.title}
+             </h3>
+             <div class="flex gap-4 text-sm text-gray-400 mb-3">
+               <span>✍️ ${article.author}</span>
+               <span>📅 ${article.date}</span>
+             </div>
+             <button onclick="window.toggleArticleDetail(${index})" class="text-sm text-amber-300 hover:text-amber-200 transition font-semibold flex items-center gap-1">
+               <i data-lucide="chevron-down" style="width: 16px; height: 16px;" class="article-toggle-icon" id="toggle-icon-${index}"></i>
+               اقرأ المقالة الكاملة
+             </button>
+           </div>
+         </div>
+         <div id="detail-${index}" class="article-detail hidden mt-6 pt-6 border-t border-amber-400/20">
+           ${article.fullContent || '<p class="text-gray-300 leading-relaxed">محتوى المقالة...</p>'}
+         </div>
+       </div>
+     `).join('');
+     lucide.createIcons();
+   }
+
+   window.toggleArticleDetail = function(index) {
+     const detail = document.getElementById(`detail-${index}`);
+     const icon = document.getElementById(`toggle-icon-${index}`);
+     if (detail) {
+       detail.classList.toggle('hidden');
+       icon.style.transform = detail.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+       // Smooth scroll to article
+       if (!detail.classList.contains('hidden')) {
+         setTimeout(() => {
+           detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+         }, 100);
+       }
+     }
+   }
+
+   window.openArticleFromArray = function(index) {
+     if (articles[index]) {
+       openArticle(articles[index]);
+     }
+   }
+
+   // Override the original addArticle function
+   window.addArticle = async function(event) {
+     event.preventDefault();
+     
+     const title = document.getElementById('article-title').value.trim();
+     const author = document.getElementById('article-author').value.trim();
+     const password = document.getElementById('article-password').value.trim();
+     const fileInput = document.getElementById('article-file');
+     const file = fileInput.files[0];
+     const messageDiv = document.getElementById('password-message');
+
+     if (!title || !author || !file || !password) {
+       messageDiv.classList.remove('hidden', 'bg-green-500/20', 'border-green-400/50', 'text-green-200');
+       messageDiv.classList.add('bg-red-500/20', 'border-red-400/50', 'text-red-200', 'border');
+       messageDiv.innerHTML = `
+         <div class="flex items-center gap-3">
+           <i data-lucide="alert-circle" style="width: 20px; height: 20px;" class="flex-shrink-0"></i>
+           <p class="font-semibold">⚠️ من فضلك ملئي جميع الحقول المطلوبة</p>
+         </div>
+       `;
+       lucide.createIcons();
+       return;
+     }
+
+     const cleanPassword = password.trim();
+     
+     if (cleanPassword !== ADMIN_PASSWORD) {
+       messageDiv.classList.remove('hidden', 'bg-green-500/20', 'border-green-400/50', 'text-green-200');
+       messageDiv.classList.add('bg-red-500/20', 'border-red-400/50', 'text-red-200', 'border');
+       
+       const fileName = file.name;
+       const whatsappMessage = encodeURIComponent(
+         `🚨 *طلب نشر مقالة جديدة*\n\n` +
+         `*📄 العنوان:* ${title}\n` +
+         `*✍️ الكاتبة:* ${author}\n` +
+         `*📎 الملف:* ${fileName}\n\n` +
+         `الرجاء مراجعة ونشر المقالة`
+       );
+       
+       messageDiv.innerHTML = `
+         <div class="flex items-start gap-3">
+           <i data-lucide="lock" style="width: 20px; height: 20px;" class="flex-shrink-0 mt-0.5"></i>
+           <div class="flex-1">
+             <p class="font-semibold mb-3">🔐 رمز سري غير صحيح</p>
+             <div class="bg-white/5 rounded p-3 mb-3 text-sm">
+               <p class="mb-2"><strong>📋 تفاصيل المقالة:</strong></p>
+               <p class="text-xs mb-1">📄 <strong>العنوان:</strong> ${title}</p>
+               <p class="text-xs mb-1">✍️ <strong>الكاتبة:</strong> ${author}</p>
+               <p class="text-xs">📎 <strong>الملف:</strong> ${fileName}</p>
+             </div>
+             <a href="https://wa.me/9647759392919?text=${whatsappMessage}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded text-sm font-semibold transition">
+               <i data-lucide="send" style="width: 16px; height: 16px;"></i>
+               📱 إرسال للمالك عبر واتساب
+             </a>
+           </div>
+         </div>
+       `;
+       lucide.createIcons();
+       return;
+     }
+
+     messageDiv.classList.add('hidden');
+     messageDiv.innerHTML = '';
+
+     const reader = new FileReader();
+     reader.onload = function(e) {
+       const date = new Date().toLocaleDateString('ar-SA');
+       
+       const article = {
+         id: Date.now(),
+         title,
+         author,
+         fileName: file.name,
+         fullContent: `<p class="text-gray-300 leading-relaxed">محتوى المقالة</p>`,
+         date
+       };
+
+       articles.unshift(article);
+       document.getElementById('article-form').reset();
+       renderArticles();
+       localStorage.setItem('articlesData', JSON.stringify(articles));
+       
+       messageDiv.classList.remove('hidden', 'bg-red-500/20', 'border-red-400/50', 'text-red-200');
+       messageDiv.classList.add('bg-green-500/20', 'border-green-400/50', 'text-green-200', 'border');
+       messageDiv.innerHTML = `
+         <div class="flex items-center gap-3">
+           <i data-lucide="check-circle" style="width: 20px; height: 20px;" class="flex-shrink-0"></i>
+           <p class="font-semibold">✅ تم نشر المقالة بنجاح!</p>
+         </div>
+       `;
+       lucide.createIcons();
+       setTimeout(() => {
+         messageDiv.classList.add('hidden');
+       }, 3000);
+     };
+
+     reader.readAsDataURL(file);
+   };
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9efd467d26bedf98',t:'MTc3Njc4MzgwNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
